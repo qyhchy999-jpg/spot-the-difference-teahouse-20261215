@@ -1,0 +1,48 @@
+/* Twin Teahouse page shell: the game itself is one canvas, drawn in code. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #171126;
+  min-height: 100%;
+  font-family: Georgia, "Times New Roman", serif;
+}
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  background:
+    radial-gradient(900px 500px at 20% 0%, #33245e 0%, transparent 60%),
+    radial-gradient(800px 480px at 85% 100%, #4a2340 0%, transparent 55%),
+    #171126;
+}
+#stage {
+  width: min(1280px, 100vw, 177.78vh);
+  padding: 0;
+  line-height: 0;
+}
+#board {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  height: auto;
+  display: block;
+  border-radius: 6px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55);
+  cursor: crosshair;
+  outline: none;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#board:focus-visible {
+  outline: 3px solid #ffd166;
+  outline-offset: 3px;
+}
+#fallback {
+  display: none;
+  color: #f4e9d8;
+  line-height: 1.5;
+  padding: 16px 20px;
+  font-size: 17px;
+}
+.no-js #fallback { display: block; }
